@@ -1,37 +1,11 @@
-# Чёрная пятница в Москве — Горбилет
+# Новогодний календарь впечатлений в Москве
 
-Лендинг с акциями на спектакли, концерты, стендап, семейный отдых и новогодние события в Москве.
+[Открыть календарь для био Instagram](https://gorbilet-site.github.io/blackfriday-newyear-moscow-inst/)
 
-Сайт: https://gorbilet-site.github.io/blackfriday-newyear-moscow-inst/
+В афише 29 предложений Горбилета на декабрь 2026 года и январь 2027 года. События можно отобрать по теме и дате. Избранное хранится в браузере.
 
-## Файлы
+Для этой версии используются `utm_source=inst`, `utm_medium=bio_msk` и `utm_term=newyear2027`. Категория и идентификатор зависят от события.
 
-- `black-friday-moscow/dist/` — исходные HTML, CSS, JavaScript, фотографии, шрифты и маскот.
-- `docs/index.html` — готовая автономная страница для GitHub Pages, со встроенными ресурсами.
-- `black-friday-moscow/README.md` — описание оформления, контента и UTM-разметки.
-- `black-friday-moscow/photo-sources.json` — источники фотографий.
+[Исходники и порядок обновления](black-friday-moscow/README.md) · [Ссылки с UTM](black-friday-moscow/links.json)
 
-## Локальный просмотр и обновление
-
-Нужен Node.js; установка пакетов не требуется.
-
-```sh
-cd black-friday-moscow
-npm run dev
-```
-
-Локальный адрес: http://127.0.0.1:4173/
-
-После правок файлов в `black-friday-moscow/dist/` обновите автономную страницу:
-
-```sh
-node black-friday-moscow/export.mjs
-```
-
-Команда из корня репозитория также обновляет `docs/index.html`. После коммита и отправки изменений в `main` GitHub Pages автоматически публикует папку `/docs`.
-
-Дизайн использует локальный Inter, красный, белый и чёрный цвета. Все четыре блока ТЗ сохранены; шесть ссылок на Горбилет содержат UTM, ссылка VK оставлена без разметки.
-
-## Канал: Instagram
-
-UTM: utm_source=inst, utm_medium=stories_msk, utm_campaign=blackfriday_other_msk. utm_content — последний сегмент ссылки.
+GitHub Pages публикует файл `docs/index.html` из ветки `main`. Эту страницу можно сохранить и открыть без сервера. Для покупки билетов понадобится интернет.
